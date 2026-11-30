@@ -1,66 +1,66 @@
 {
-  "geradoEm": "2026-11-30T06:02:37.972Z",
+  "geradoEm": "2026-11-30T18:01:55.383Z",
   "repositoriosAnalisados": 34,
-  "totalBytes": 19372402,
+  "totalBytes": 19435117,
   "todas": [
     {
       "nome": "TypeScript",
-      "bytes": 5843463,
-      "percentual": 30.16385371313273,
+      "bytes": 5867634,
+      "percentual": 30.190885910282915,
       "cor": "#3178c6"
     },
     {
       "nome": "Java",
-      "bytes": 5829715,
-      "percentual": 30.092886777798643,
+      "bytes": 5834568,
+      "percentual": 30.020750582566595,
       "cor": "#b07219"
     },
     {
       "nome": "Python",
-      "bytes": 3579265,
-      "percentual": 18.476103273099536,
+      "bytes": 3606188,
+      "percentual": 18.555010499808155,
       "cor": "#3572A5"
     },
     {
       "nome": "HTML",
-      "bytes": 2131096,
-      "percentual": 11.000680246053122,
+      "bytes": 2135549,
+      "percentual": 10.988094386053863,
       "cor": "#e34c26"
     },
     {
       "nome": "CSS",
-      "bytes": 1382205,
-      "percentual": 7.134918013780635,
+      "bytes": 1384520,
+      "percentual": 7.123805840736641,
       "cor": "#663399"
     },
     {
       "nome": "C++",
       "bytes": 223141,
-      "percentual": 1.1518499358004237,
+      "percentual": 1.148133041854083,
       "cor": "#f34b7d"
     },
     {
       "nome": "SCSS",
       "bytes": 157722,
-      "percentual": 0.8141582029941357,
+      "percentual": 0.8115310033893801,
       "cor": "#c6538c"
     },
     {
       "nome": "JavaScript",
       "bytes": 155861,
-      "percentual": 0.8045517535719112,
+      "percentual": 0.8019555529302962,
       "cor": "#f1e05a"
     },
     {
       "nome": "Shell",
       "bytes": 56159,
-      "percentual": 0.28989177490741724,
+      "percentual": 0.2889563258096156,
       "cor": "#89e051"
     },
     {
       "nome": "C",
       "bytes": 13775,
-      "percentual": 0.07110630886144113,
+      "percentual": 0.07087685656844772,
       "cor": "#555555"
     }
   ]
