@@ -1,66 +1,66 @@
 {
-  "geradoEm": "2026-12-02T18:02:16.861Z",
+  "geradoEm": "2026-12-03T06:02:47.466Z",
   "repositoriosAnalisados": 35,
-  "totalBytes": 19456913,
+  "totalBytes": 19675690,
   "todas": [
     {
       "nome": "TypeScript",
-      "bytes": 5867634,
-      "percentual": 30.157065511882593,
+      "bytes": 6008055,
+      "percentual": 30.535422137673446,
       "cor": "#3178c6"
     },
     {
       "nome": "Java",
       "bytes": 5834568,
-      "percentual": 29.987120772961262,
+      "percentual": 29.653689400473375,
       "cor": "#b07219"
     },
     {
       "nome": "Python",
-      "bytes": 3627984,
-      "percentual": 18.64624670933154,
+      "bytes": 3630019,
+      "percentual": 18.44925895864389,
       "cor": "#3572A5"
     },
     {
       "nome": "HTML",
-      "bytes": 2135549,
-      "percentual": 10.975785315995399,
+      "bytes": 2150669,
+      "percentual": 10.9305899818507,
       "cor": "#e34c26"
     },
     {
       "nome": "CSS",
-      "bytes": 1384520,
-      "percentual": 7.115825619408382,
+      "bytes": 1420166,
+      "percentual": 7.217871393582639,
       "cor": "#663399"
     },
     {
       "nome": "C++",
       "bytes": 223141,
-      "percentual": 1.1468468816199158,
+      "percentual": 1.1340949161122176,
       "cor": "#f34b7d"
+    },
+    {
+      "nome": "JavaScript",
+      "bytes": 179376,
+      "percentual": 0.911663072552983,
+      "cor": "#f1e05a"
     },
     {
       "nome": "SCSS",
       "bytes": 157722,
-      "percentual": 0.810621911091446,
+      "percentual": 0.801608482345473,
       "cor": "#c6538c"
     },
     {
-      "nome": "JavaScript",
-      "bytes": 155861,
-      "percentual": 0.8010571872321164,
-      "cor": "#f1e05a"
-    },
-    {
       "nome": "Shell",
-      "bytes": 56159,
-      "percentual": 0.2886326314970931,
+      "bytes": 58199,
+      "percentual": 0.29579140553647676,
       "cor": "#89e051"
     },
     {
       "nome": "C",
       "bytes": 13775,
-      "percentual": 0.07079745898026064,
+      "percentual": 0.07001025122880061,
       "cor": "#555555"
     }
   ]
