@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2026-12-03T18:02:16.768Z",
-  "referencia": "2026-12-03",
+  "geradoEm": "2026-12-04T06:01:48.490Z",
+  "referencia": "2026-12-04",
   "desde": "2020-01-05",
   "total": 2371,
   "atual": {
@@ -13,12 +13,8 @@
     "inicio": "2026-09-16",
     "fim": "2026-10-14"
   },
-  "diasAnalisados": 2525,
+  "diasAnalisados": 2526,
   "ultimosDias": [
-    {
-      "data": "2026-09-04",
-      "total": 1
-    },
     {
       "data": "2026-09-05",
       "total": 9
@@ -378,6 +374,10 @@
     {
       "data": "2026-12-03",
       "total": 2
+    },
+    {
+      "data": "2026-12-04",
+      "total": 0
     }
   ]
 }
