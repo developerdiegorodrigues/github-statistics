@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="182" viewBox="0 0 480 182" role="img" aria-labelledby="titulo desc">
   <title id="titulo">Linguagens mais utilizadas (incluindo repositórios privados)</title>
-  <desc id="desc">Linguagens mais utilizadas (incluindo repositórios privados): TypeScript 30,9%, Java 29,4%, Python 18,5%, HTML 10,8%, CSS 7,2%, C++ 1,1%, Outras 2,1%.</desc>
+  <desc id="desc">Linguagens mais utilizadas (incluindo repositórios privados): TypeScript 30,7%, Java 30,3%, Python 18,0%, HTML 10,8%, CSS 7,0%, C++ 1,1%, Outras 2,0%.</desc>
   <style>
     svg { --fundo: #0d1117; --superficie: #161b22; --borda: #30363d; --texto: #e6edf3; --textofraco: #8b949e; --destaque: #2f81f7; --chama: #f0883e; --sucesso: #3fb950; }
     @media (prefers-color-scheme: light) {
@@ -37,29 +37,29 @@
     <text class="titulo anim" style="animation-delay: 0.10s" x="20" y="34">Linguagens mais utilizadas (incluindo repositórios privados)</text>
     <g transform="translate(20 48)" clip-path="url(#recorte-barra)">
       <g class="cresce" style="animation-delay: 0.15s">
-      <rect x="0.00" y="0" width="135.80" height="12" fill="#3178c6"/>
-      <rect x="135.80" y="0" width="129.49" height="12" fill="#b07219"/>
-      <rect x="265.29" y="0" width="81.56" height="12" fill="#3572A5"/>
-      <rect x="346.85" y="0" width="47.65" height="12" fill="#e34c26"/>
-      <rect x="394.50" y="0" width="31.46" height="12" fill="#663399"/>
-      <rect x="425.96" y="0" width="4.94" height="12" fill="#f34b7d"/>
-      <rect x="430.90" y="0" width="9.10" height="12" fill="var(--textofraco)"/>
+      <rect x="0.00" y="0" width="135.27" height="12" fill="#3178c6"/>
+      <rect x="135.27" y="0" width="133.26" height="12" fill="#b07219"/>
+      <rect x="268.53" y="0" width="79.26" height="12" fill="#3572A5"/>
+      <rect x="347.79" y="0" width="47.70" height="12" fill="#e34c26"/>
+      <rect x="395.49" y="0" width="30.86" height="12" fill="#663399"/>
+      <rect x="426.35" y="0" width="4.80" height="12" fill="#f34b7d"/>
+      <rect x="431.16" y="0" width="8.84" height="12" fill="var(--textofraco)"/>
       </g>
     </g>
     <g class="anim" style="animation-delay: 0.35s">
       <circle cx="24" cy="84" r="4.5" fill="#3178c6"/>
       <text class="item" x="37" y="88">TypeScript</text>
-      <text class="legenda" x="216" y="88" text-anchor="end">30,9%</text>
+      <text class="legenda" x="216" y="88" text-anchor="end">30,7%</text>
     </g>
     <g class="anim" style="animation-delay: 0.41s">
       <circle cx="24" cy="108" r="4.5" fill="#b07219"/>
       <text class="item" x="37" y="112">Java</text>
-      <text class="legenda" x="216" y="112" text-anchor="end">29,4%</text>
+      <text class="legenda" x="216" y="112" text-anchor="end">30,3%</text>
     </g>
     <g class="anim" style="animation-delay: 0.47s">
       <circle cx="24" cy="132" r="4.5" fill="#3572A5"/>
       <text class="item" x="37" y="136">Python</text>
-      <text class="legenda" x="216" y="136" text-anchor="end">18,5%</text>
+      <text class="legenda" x="216" y="136" text-anchor="end">18,0%</text>
     </g>
     <g class="anim" style="animation-delay: 0.53s">
       <circle cx="24" cy="156" r="4.5" fill="#e34c26"/>
@@ -69,7 +69,7 @@
     <g class="anim" style="animation-delay: 0.59s">
       <circle cx="256" cy="84" r="4.5" fill="#663399"/>
       <text class="item" x="269" y="88">CSS</text>
-      <text class="legenda" x="448" y="88" text-anchor="end">7,2%</text>
+      <text class="legenda" x="448" y="88" text-anchor="end">7,0%</text>
     </g>
     <g class="anim" style="animation-delay: 0.65s">
       <circle cx="256" cy="108" r="4.5" fill="#f34b7d"/>
@@ -79,6 +79,6 @@
     <g class="anim" style="animation-delay: 0.71s">
       <circle cx="256" cy="132" r="4.5" fill="var(--textofraco)"/>
       <text class="item" x="269" y="136">Outras</text>
-      <text class="legenda" x="448" y="136" text-anchor="end">2,1%</text>
+      <text class="legenda" x="448" y="136" text-anchor="end">2,0%</text>
     </g>
 </svg>
