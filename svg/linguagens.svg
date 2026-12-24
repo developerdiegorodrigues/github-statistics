@@ -37,10 +37,10 @@
     <text class="titulo anim" style="animation-delay: 0.10s" x="20" y="34">Linguagens mais utilizadas (incluindo repositórios privados)</text>
     <g transform="translate(20 48)" clip-path="url(#recorte-barra)">
       <g class="cresce" style="animation-delay: 0.15s">
-      <rect x="0.00" y="0" width="135.25" height="12" fill="#3178c6"/>
-      <rect x="135.25" y="0" width="133.27" height="12" fill="#b07219"/>
-      <rect x="268.52" y="0" width="79.27" height="12" fill="#3572A5"/>
-      <rect x="347.79" y="0" width="47.70" height="12" fill="#e34c26"/>
+      <rect x="0.00" y="0" width="135.24" height="12" fill="#3178c6"/>
+      <rect x="135.24" y="0" width="133.26" height="12" fill="#b07219"/>
+      <rect x="268.50" y="0" width="79.27" height="12" fill="#3572A5"/>
+      <rect x="347.77" y="0" width="47.72" height="12" fill="#e34c26"/>
       <rect x="395.49" y="0" width="30.86" height="12" fill="#663399"/>
       <rect x="426.35" y="0" width="4.80" height="12" fill="#f34b7d"/>
       <rect x="431.16" y="0" width="8.84" height="12" fill="var(--textofraco)"/>
