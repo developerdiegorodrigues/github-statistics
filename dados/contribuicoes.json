@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2027-01-01T18:01:14.198Z",
-  "referencia": "2027-01-01",
+  "geradoEm": "2027-01-02T06:01:27.148Z",
+  "referencia": "2027-01-02",
   "desde": "2020-01-05",
   "total": 2403,
   "atual": {
@@ -13,12 +13,8 @@
     "inicio": "2026-09-16",
     "fim": "2026-10-14"
   },
-  "diasAnalisados": 2554,
+  "diasAnalisados": 2555,
   "ultimosDias": [
-    {
-      "data": "2026-10-03",
-      "total": 9
-    },
     {
       "data": "2026-10-04",
       "total": 4
@@ -377,6 +373,10 @@
     },
     {
       "data": "2027-01-01",
+      "total": 0
+    },
+    {
+      "data": "2027-01-02",
       "total": 0
     }
   ]
